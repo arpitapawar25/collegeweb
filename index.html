@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ABC College - Excellence in Education</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f8f9fa;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    nav {
+      display: flex;
+      gap: 20px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #3498db;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 100px 40px;
+      text-align: center;
+      position: relative;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      margin: 0 0 20px;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    }
+
+    .hero p {
+      font-size: 20px;
+      margin: 0;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .section {
+      padding: 60px 40px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .section h2 {
+      text-align: center;
+      font-size: 36px;
+      margin-bottom: 40px;
+      color: #2c3e50;
+    }
+
+    .about {
+      background: white;
+      display: flex;
+      align-items: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .about img {
+      width: 400px;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .courses {
+      background: #f8f9fa;
+    }
+
+    .course-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+    }
+
+    .course-card {
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .course-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .course-card h3 {
+      color: #2c3e50;
+      margin-bottom: 15px;
+    }
+
+    .faculty {
+      background: white;
+    }
+
+    .faculty-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .faculty-card {
+      background: #f8f9fa;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+
+    .faculty-card img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 15px;
+    }
+
+    .admissions {
+      background: #3498db;
+      color: white;
+      text-align: center;
+    }
+
+    .admissions h2 {
+      color: white;
+    }
+
+    .contact {
+      background: white;
+    }
+
+    .contact-form {
+      max-width: 600px;
+      margin: 0 auto;
+      display: grid;
+      gap: 20px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      padding: 15px;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+      font-size: 16px;
+    }
+
+    .contact-form button {
+      background: #2c3e50;
+      color: white;
+      border: none;
+      padding: 15px;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .contact-form button:hover {
+      background: #34495e;
+    }
+
+    footer {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      .hero {
+        padding: 60px 20px;
+      }
+
+      .hero h1 {
+        font-size: 32px;
+      }
+
+      .about {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .section {
+        padding: 40px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">🎓 ABC College</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#courses">Courses</a>
+      <a href="#faculty">Faculty</a>
+      <a href="#admissions">Admissions</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h1>Welcome to ABC College</h1>
+    <p>Empowering minds, shaping futures. Join our community of learners and innovators.</p>
+  </section>
+
+  <section class="section about" id="about">
+    <div>
+      <h2>About Our College</h2>
+      <p>ABC College has been a beacon of educational excellence for over 50 years. We offer a comprehensive range of undergraduate and graduate programs designed to prepare students for success in their chosen careers. Our state-of-the-art facilities, experienced faculty, and commitment to innovation make us a top choice for higher education.</p>
+    </div>
+    <img src="https://images.unsplash.com/photo-1564981797816-1043664bf78d?auto=format&fit=crop&w=800&q=80" alt="College Campus">
+  </section>
+
+  <section class="section courses" id="courses">
+    <h2>Our Courses</h2>
+    <div class="course-grid">
+      <div class="course-card">
+        <h3>Computer Science</h3>
+        <p>Learn cutting-edge technologies and programming skills for the digital age.</p>
+      </div>
+      <div class="course-card">
+        <h3>Business Administration</h3>
+        <p>Develop leadership and management skills for a successful business career.</p>
+      </div>
+      <div class="course-card">
+        <h3>Engineering</h3>
+        <p>Master the principles of engineering and innovation across various disciplines.</p>
+      </div>
+      <div class="course-card">
+        <h3>Liberal Arts</h3>
+        <p>Explore humanities, social sciences, and develop critical thinking skills.</p>
+      </div>
+      <div class="course-card">
+        <h3>Health Sciences</h3>
+        <p>Prepare for careers in healthcare with comprehensive medical training.</p>
+      </div>
+      <div class="course-card">
+        <h3>Environmental Science</h3>
+        <p>Study environmental issues and sustainable solutions for our planet.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section faculty" id="faculty">
+    <h2>Meet Our Faculty</h2>
+    <div class="faculty-grid">
+      <div class="faculty-card">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=80" alt="Professor John Doe">
+        <h3>Dr. John Doe</h3>
+        <p>Computer Science Department Head</p>
+      </div>
+      <div class="faculty-card">
+        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?auto=format&fit=crop&w=300&q=80" alt="Professor Jane Smith">
+        <h3>Dr. Jane Smith</h3>
+        <p>Business Administration Chair</p>
+      </div>
+      <div class="faculty-card">
+        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=300&q=80" alt="Professor Mike Johnson">
+        <h3>Dr. Mike Johnson</h3>
+        <p>Engineering Professor</p>
+      </div>
+      <div class="faculty-card">
+        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=300&q=80" alt="Professor Sarah Wilson">
+        <h3>Dr. Sarah Wilson</h3>
+        <p>Liberal Arts Dean</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section admissions" id="admissions">
+    <h2>Admissions</h2>
+    <p>Join our vibrant community of scholars. We offer various admission pathways and financial aid options to make education accessible to all qualified students.</p>
+    <button onclick="alert('Admissions information coming soon!')">Apply Now</button>
+  </section>
+
+  <section class="section contact" id="contact">
+    <h2>Contact Us</h2>
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 ABC College. All rights reserved. | Developed by Arpita Pawar</p>
+  </footer>
+
+  <script>
+    document.querySelector('.contact-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Thank you for your message! We will get back to you soon.');
+      this.reset();
+    });
+  </script>
+</body>
+</html>
